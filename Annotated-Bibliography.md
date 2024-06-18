@@ -5,10 +5,10 @@
 **Summary**<br /> 
 The study "How does fake news spread? Understanding pathways of disinformation spread through APIs" by North, Piwek, and Joinson investigates the mechanisms by which fake news propagates online, focusing on the role of APIs and bots. Conducted over a period involving significant data analysis, this research highlights how automated systems can hijack social media platforms to amplify misinformation. Key issues identified include the rapid dissemination of false information through coordinated bot activities, the manipulation of APIs to spread disinformation, and the challenges in curbing these activities to maintain the integrity of information online.
 
-**Methodology**. 
+**Methodology**<br />
 The study utilized a mixed-methods approach, combining quantitative analysis of social media data with qualitative case studies. Data were collected from major social media platforms, focusing on interactions facilitated by APIs and bot activities. Advanced data mining techniques were employed to track the spread of disinformation, analyze network patterns, and identify key actors involved in the propagation of fake news. The study also included interviews with experts in digital security and social media analytics to provide context and depth to the findings.
 
-**Findings**. 
+**Findings**<br />
 - **APIs as Amplifiers:** APIs are frequently exploited by bots to disseminate disinformation quickly and widely, bypassing traditional content moderation systems.
 - **Bot Networks:** Coordinated bot networks play a significant role in the rapid spread of fake news, creating an illusion of consensus and amplifying misleading content.
 - **Manipulation Tactics:** Bots often use sophisticated tactics to appear legitimate, such as mimicking human behavior and engaging with real users to spread misinformation.
@@ -19,13 +19,13 @@ The study utilized a mixed-methods approach, combining quantitative analysis of 
 
 [link](https://journals.sagepub.com/doi/epub/10.3102/0013189X211017495)
 
-**Summary**
+**Summary**<br />
 this study conducted by Joel Breakstone examines the ability of high school students in the United States to evaluate digital information. Conducted between June 2018 and May 2019, the study involved 3,446 students who completed six constructed-response tasks using a live internet connection. The study highlights significant difficulties students face in identifying credible sources, interpreting content, and recognizing advertisements online. These findings underscore the urgent need for enhanced digital literacy education to prepare students for navigating the complex online information landscape.
 
-**Methodology**
+**Methodology**<br />
 The study assessed 3,446 high school students from a nationally representative sample over a one-year period. Participants were given six constructed-response tasks designed to measure their skills in evaluating digital information. Tasks included evaluating the credibility of a website on climate change, discerning the validity of a video about voter fraud, and distinguishing between news articles and sponsored content. Students performed these tasks using a live internet connection to reflect real-world conditions. The assessment results were analyzed using a multilevel regression model to identify variations based on demographic factors such as grade level, socioeconomic status, race, and maternal education.
 
-**Findings**
+**Findings**<br />
 - **Difficulty in Identifying Credible Sources:** Many students were unable to distinguish between genuine and misleading information online. For instance, 96% failed to identify the biased nature of a climate change website funded by the fossil fuel industry.
 - **Misinterpretation of Content:** Over half of the students considered a misleading video about voter fraud, which was actually filmed in Russia, as strong evidence of voter fraud in the U.S.
 - **Inability to Recognize Advertisements:** Two-thirds of the students could not differentiate between news articles and sponsored content on a popular news website's homepage.
@@ -35,13 +35,13 @@ The study assessed 3,446 high school students from a nationally representative s
 # Misinformation in action: Fake news exposure is linked to lower trust in media, higher trust in government when your side is in power: 
 [link](https://misinforeview.hks.harvard.edu/article/misinformation-in-action-fake-news-exposure-is-linked-to-lower-trust-in-media-higher-trust-in-government-when-your-side-is-in-power/) 
 
-**Summary**
+**Summary**<br />
 The article "Misinformation in Action: Fake News Exposure is Linked to Lower Trust in Media, Higher Trust in Government When Your Side is in Power" examines the impact of exposure to fake news on public perceptions of media and government trust. It highlights that exposure to misinformation tends to decrease trust in traditional media sources while simultaneously increasing trust in government institutions, particularly when the government aligns with the individual's political beliefs. This phenomenon suggests a polarization effect where misinformation undermines confidence in objective media reporting but reinforces trust in partisan-aligned governmental narratives.
 
-**Methodology**
+**Methodology**<br />
 The study employed a quantitative approach to analyze the relationship between exposure to fake news and changes in trust levels towards media and government. Data was collected through surveys that measured participants' exposure to misinformation, their trust in media outlets, and their trust in government entities. Statistical analyses, including regression models, were utilized to identify correlations and patterns in how exposure to misinformation influenced trust dynamics across different political affiliations and demographic groups.
 
-**Findings**
+**Findings**<br />
 - Exposure to fake news correlates with decreased trust in traditional media outlets.
 - Individuals who encounter misinformation tend to exhibit heightened trust in government institutions.
 - This effect is particularly pronounced when the government's messaging aligns with the individual's political beliefs.
@@ -52,13 +52,13 @@ The study employed a quantitative approach to analyze the relationship between e
 #  Disinformation is a threat to our trust ecosystem. Experts explain how to curb it:
 [link](https://www.weforum.org/agenda/2024/03/disinformation-trust-ecosystem-experts-curb-it/)
 
-**Summary**
+**Summary**<br />
 The article from the World Economic Forum, "Disinformation is a Threat to Our Trust Ecosystem: Experts Explain How to Curb It," discusses the challenges posed by the rapid spread of misinformation and its impact on trust in media. It highlights how the speed and virality of misinformation often surpass the verification capabilities of legitimate news organizations. This dynamic creates a landscape where the public finds it increasingly difficult to differentiate between reliable journalism and false information, thereby facilitating the proliferation of disinformation and undermining trust in traditional media.
 
-**Methodology**
+**Methodology**<br />
 The article draws on insights and expertise from various experts and stakeholders in the field of media and information integrity. It synthesizes perspectives on the mechanisms through which misinformation spreads and the systemic challenges it poses to the trust ecosystem. Key themes include the technological and societal factors that contribute to the rapid dissemination of disinformation and the strategies proposed by experts to mitigate its harmful effects.
 
-**Findings**
+**Findings**<br />
 - Misinformation spreads at a pace that exceeds the capabilities of traditional fact-checking and verification processes employed by legitimate news organizations.
 - This rapid dissemination undermines the public's ability to discern between accurate reporting and false information, leading to widespread confusion.
 - The environment created by misinformation erodes trust in mainstream media sources, as audiences struggle to distinguish credible journalism from misleading content.
@@ -68,13 +68,13 @@ The article draws on insights and expertise from various experts and stakeholder
 # Misinformation abounds because “trusted” sources promote untrustworthy information
 [link](https://bigthink.com/health/misinformation-trusted-sources/)
 
-**Summary**
+**Summary**<br />
 The article discusses how the presence of questionable research and low-quality studies in academic journals, which receive widespread media attention, contributes to the spread of misinformation. It highlights that media outlets often sensationalize preliminary or flawed research findings, leading the public to believe in unverified or misleading information. An example provided by Big Think involves the media's exaggerated coverage of a study on vitamin B6 and depression, despite the study's significant limitations.
 
-**Methodology**
+**Methodology**<br />
 The article draws on specific cases and examples to illustrate how the dissemination of untrustworthy information occurs through trusted sources. It critiques the handling of scientific research by media outlets, emphasizing instances where sensationalized reporting of flawed studies contributes to misinformation.
 
-**Findings**
+**Findings**<br />
 - Questionable research and low-quality studies in academic journals can receive widespread media coverage, amplifying misinformation.
 - Media outlets sometimes sensationalize preliminary or flawed research findings, misleading the public into believing unverified information.
 - The example of vitamin B6 and depression illustrates how overhyped coverage of studies with significant limitations contributes to the spread of misinformation.
