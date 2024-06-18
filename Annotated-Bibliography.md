@@ -31,3 +31,22 @@ The study assessed 3,446 high school students from a nationally representative s
 - **Inability to Recognize Advertisements:** Two-thirds of the students could not differentiate between news articles and sponsored content on a popular news website's homepage.
 - **Over Reliance on Superficial Indicators:** Students often judged the credibility of a website based on its aesthetics, domain, or self-description rather than investigating its background and affiliations.
 
+
+# Misinformation in action: Fake news exposure is linked to lower trust in media, higher trust in government when your side is in power: 
+[link] (https://misinforeview.hks.harvard.edu/article/misinformation-in-action-fake-news-exposure-is-linked-to-lower-trust-in-media-higher-trust-in-government-when-your-side-is-in-power/) 
+
+## Summary
+The article "Misinformation in Action: Fake News Exposure is Linked to Lower Trust in Media, Higher Trust in Government When Your Side is in Power" examines the impact of exposure to fake news on public perceptions of media and government trust. It highlights that exposure to misinformation tends to decrease trust in traditional media sources while simultaneously increasing trust in government institutions, particularly when the government aligns with the individual's political beliefs. This phenomenon suggests a polarization effect where misinformation undermines confidence in objective media reporting but reinforces trust in partisan-aligned governmental narratives.
+
+## Methodology
+The study employed a quantitative approach to analyze the relationship between exposure to fake news and changes in trust levels towards media and government. Data was collected through surveys that measured participants' exposure to misinformation, their trust in media outlets, and their trust in government entities. Statistical analyses, including regression models, were utilized to identify correlations and patterns in how exposure to misinformation influenced trust dynamics across different political affiliations and demographic groups.
+
+## Findings
+- Exposure to fake news correlates with decreased trust in traditional media outlets.
+- Individuals who encounter misinformation tend to exhibit heightened trust in government institutions.
+- This effect is particularly pronounced when the government's messaging aligns with the individual's political beliefs.
+- Misinformation contributes to polarization by eroding confidence in objective media reporting while reinforcing trust in politically aligned government narratives.
+- The study highlights the intricate relationship between misinformation exposure, media trust, and partisan perceptions of governmental credibility.
+
+
+
