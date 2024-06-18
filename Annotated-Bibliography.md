@@ -120,5 +120,6 @@ The study employs a qualitative research approach, conducting in-depth interview
 - Perceptions of credibility are shaped by factors such as familiarity, transparency, and perceived bias, influencing how different generations assess the trustworthiness of media outlets.
 - The study underscores the importance of understanding generational differences in media consumption and trust perceptions to effectively address challenges related to misinformation and media literacy in diverse age demographics.
 
-
+## link to the online document:
+[enjoy:](https://docs.google.com/document/d/1E-87jalR8UVtqtXplWaqbJSBYWg8dh8_AG1nsT6fSls/edit)
 
