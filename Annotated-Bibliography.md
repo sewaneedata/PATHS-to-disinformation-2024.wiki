@@ -33,7 +33,7 @@ The study assessed 3,446 high school students from a nationally representative s
 
 
 # Misinformation in action: Fake news exposure is linked to lower trust in media, higher trust in government when your side is in power: 
-[link] (https://misinforeview.hks.harvard.edu/article/misinformation-in-action-fake-news-exposure-is-linked-to-lower-trust-in-media-higher-trust-in-government-when-your-side-is-in-power/) 
+[link](https://misinforeview.hks.harvard.edu/article/misinformation-in-action-fake-news-exposure-is-linked-to-lower-trust-in-media-higher-trust-in-government-when-your-side-is-in-power/) 
 
 ## Summary
 The article "Misinformation in Action: Fake News Exposure is Linked to Lower Trust in Media, Higher Trust in Government When Your Side is in Power" examines the impact of exposure to fake news on public perceptions of media and government trust. It highlights that exposure to misinformation tends to decrease trust in traditional media sources while simultaneously increasing trust in government institutions, particularly when the government aligns with the individual's political beliefs. This phenomenon suggests a polarization effect where misinformation undermines confidence in objective media reporting but reinforces trust in partisan-aligned governmental narratives.
@@ -47,6 +47,38 @@ The study employed a quantitative approach to analyze the relationship between e
 - This effect is particularly pronounced when the government's messaging aligns with the individual's political beliefs.
 - Misinformation contributes to polarization by eroding confidence in objective media reporting while reinforcing trust in politically aligned government narratives.
 - The study highlights the intricate relationship between misinformation exposure, media trust, and partisan perceptions of governmental credibility.
+
+
+#  Disinformation is a threat to our trust ecosystem. Experts explain how to curb it:
+[link](https://www.weforum.org/agenda/2024/03/disinformation-trust-ecosystem-experts-curb-it/)
+
+## Summary:
+The article from the World Economic Forum, "Disinformation is a Threat to Our Trust Ecosystem: Experts Explain How to Curb It," discusses the challenges posed by the rapid spread of misinformation and its impact on trust in media. It highlights how the speed and virality of misinformation often surpass the verification capabilities of legitimate news organizations. This dynamic creates a landscape where the public finds it increasingly difficult to differentiate between reliable journalism and false information, thereby facilitating the proliferation of disinformation and undermining trust in traditional media.
+
+## Methodology:
+The article draws on insights and expertise from various experts and stakeholders in the field of media and information integrity. It synthesizes perspectives on the mechanisms through which misinformation spreads and the systemic challenges it poses to the trust ecosystem. Key themes include the technological and societal factors that contribute to the rapid dissemination of disinformation and the strategies proposed by experts to mitigate its harmful effects.
+
+## Findings:
+- Misinformation spreads at a pace that exceeds the capabilities of traditional fact-checking and verification processes employed by legitimate news organizations.
+- This rapid dissemination undermines the public's ability to discern between accurate reporting and false information, leading to widespread confusion.
+- The environment created by misinformation erodes trust in mainstream media sources, as audiences struggle to distinguish credible journalism from misleading content.
+- Experts emphasize the need for collaborative efforts involving technology, media literacy education, and regulatory frameworks to combat the spread of disinformation and restore trust in reliable sources of information.
+
+
+# Misinformation abounds because “trusted” sources promote untrustworthy information
+[link](https://bigthink.com/health/misinformation-trusted-sources/)
+
+## Summary
+The article discusses how the presence of questionable research and low-quality studies in academic journals, which receive widespread media attention, contributes to the spread of misinformation. It highlights that media outlets often sensationalize preliminary or flawed research findings, leading the public to believe in unverified or misleading information. An example provided by Big Think involves the media's exaggerated coverage of a study on vitamin B6 and depression, despite the study's significant limitations.
+
+## Methodology
+The article draws on specific cases and examples to illustrate how the dissemination of untrustworthy information occurs through trusted sources. It critiques the handling of scientific research by media outlets, emphasizing instances where sensationalized reporting of flawed studies contributes to misinformation.
+
+## Findings
+- Questionable research and low-quality studies in academic journals can receive widespread media coverage, amplifying misinformation.
+- Media outlets sometimes sensationalize preliminary or flawed research findings, misleading the public into believing unverified information.
+- The example of vitamin B6 and depression illustrates how overhyped coverage of studies with significant limitations contributes to the spread of misinformation.
+
 
 
 
