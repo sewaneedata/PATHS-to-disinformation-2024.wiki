@@ -79,6 +79,21 @@ The article draws on specific cases and examples to illustrate how the dissemina
 - Media outlets sometimes sensationalize preliminary or flawed research findings, misleading the public into believing unverified information.
 - The example of vitamin B6 and depression illustrates how overhyped coverage of studies with significant limitations contributes to the spread of misinformation.
 
+# Who leads? Who follows?<br />
+
+# Magnifying on the Stier et al research: “Post Post-Broadcast Democracy? News Exposure in the Age of Online Intermediaries" by Stier et al. (2021)”
+
+Stier, Sebastian, et al. "Post Post-Broadcast Democracy? News Exposure in the Age of Online Intermediaries." American Political Science Review, vol. 115, no. 2, 2021, pp. 1-7. Cambridge University Press, doi:10.1017/S0003055421001222.<br />
+
+Sebastian Stier, the scientific director of the department of Computational Social Science at GESIS, carried out a research project combining cross-national data on web browsing behavior to test whether online platforms like Google and Facebook use recommender systems to influence algorithms and social interactions.<br />
+
+**Summary:**<br /> The authors examined whether these intermediaries drive citizens away from news or foster exposure to both political and nonpolitical news. The research addressed concerns about the potential negative impact of algorithmic recommender systems on the provision of political information and democratic engagement. The study aimed to understand whether intermediaries contribute to the selective avoidance of news or promote exposure to a broader range of content. 
+
+**Methodology:**<br /> Researchers combined cross-national data with survey responses by analyzing data from 7,775 participants, covering 136 million website visits over a three-month period in 2019. The study investigated the role of online intermediaries (such as social network sites and search engines) in shaping news exposure in six major democracies: France, Germany, Italy, Spain, the United Kingdom, and the United States. 
+
+**Findings:** <br /> The study found that online intermediaries play a significant role in increasing people's exposure to news, challenging the idea that these platforms only lead to selective exposure or echo chambers. Instead, they seem to facilitate broader access to both political and non-political news. This challenges the notion that intermediaries predominantly lead to selective avoidance of news content. 
+
+**Analysis:**<br /> This research provides a comprehensive investigation by combining web browsing histories with survey responses from a large and diverse sample, effectively mitigating the limitations of self-reported media use. The findings challenge prevailing concerns about algorithmic recommender systems driving selective news avoidance, instead suggesting that intermediaries can enhance exposure to both political and nonpolitical news. 
 
 
 
