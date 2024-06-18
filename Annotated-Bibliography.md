@@ -2,7 +2,7 @@
 
 [link](https://onlinelibrary.wiley.com/doi/10.1002/poi3.268)
 
-**Summary**. 
+**Summary**<br /> 
 The study "How does fake news spread? Understanding pathways of disinformation spread through APIs" by North, Piwek, and Joinson investigates the mechanisms by which fake news propagates online, focusing on the role of APIs and bots. Conducted over a period involving significant data analysis, this research highlights how automated systems can hijack social media platforms to amplify misinformation. Key issues identified include the rapid dissemination of false information through coordinated bot activities, the manipulation of APIs to spread disinformation, and the challenges in curbing these activities to maintain the integrity of information online.
 
 **Methodology**. 
