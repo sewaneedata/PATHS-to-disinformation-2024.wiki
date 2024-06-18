@@ -80,6 +80,15 @@ The article draws on specific cases and examples to illustrate how the dissemina
 - The example of vitamin B6 and depression illustrates how overhyped coverage of studies with significant limitations contributes to the spread of misinformation.
 
 # Who leads? Who follows?<br />
+**Summary:**<br />
+The study titled "Who Leads? Who Follows? Measuring Issue Attention and Agenda Setting by Legislators and the Mass Public Using Social Media Data" explores the dynamic relationship between legislators and the public in terms of agenda-setting and issue attention using social media data. Published in the American Political Science Review (2019), the research investigates whether politicians, the public, or media outlets predominantly drive discussions on key topics online. It examines whether public-led agenda creation reflects broader public interests or specific group preferences.
+
+**Methodology:**<br />
+Researchers from the American Political Science Association (APSA) analyzed tweets posted by members of the 113th Congress from January 2013 to December 2014. They employed vector autoregression models to assess whose priorities predict changes in the relationship between the public and politicians. Tweets were filtered based on topics of interest identified by the public and legislators to investigate patterns in public opinion shifts and agenda changes. Understanding whether politicians increase discussion of an issue after it gains public attention is crucial for assessing political representation.
+
+**Findings:**<br />
+- The public has the ability to influence the agenda expressed by members of Congress, but this influence is less significant compared to politicians' ability to shape public agendas.
+- Congress tends to be more responsive to shifts in attention from party supporters rather than from attentive citizens or the general public.
 
 # Magnifying on the Stier et al research: “Post Post-Broadcast Democracy? News Exposure in the Age of Online Intermediaries" by Stier et al. (2021)”
 
