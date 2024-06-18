@@ -95,5 +95,21 @@ Sebastian Stier, the scientific director of the department of Computational Soci
 
 **Analysis:**<br /> This research provides a comprehensive investigation by combining web browsing histories with survey responses from a large and diverse sample, effectively mitigating the limitations of self-reported media use. The findings challenge prevailing concerns about algorithmic recommender systems driving selective news avoidance, instead suggesting that intermediaries can enhance exposure to both political and nonpolitical news. 
 
+# How the sources of information and the perception of their credibility vary across age:
+[link](https://www.degruyter.com/document/doi/10.1515/commun-2023-0014/html)
+
+**Summary:** <br />
+The study titled "How the Sources of Information and the Perception of Their Credibility Vary Across Age: A Qualitative Examination of (Political) Media Diets Across Age Cohorts in Five Countries" investigates how different age groups consume and perceive the credibility of information sources, particularly in the realm of political media. Conducted via De Gruyter, the research offers qualitative insights into how media consumption patterns and perceptions of credibility differ among age cohorts across five countries. It examines how generational differences influence the selection and trust in various media sources, shedding light on evolving media diets and trust dynamics in a digital age.
+
+**Methodology:** <br />
+The study employs a qualitative research approach, conducting in-depth interviews or focus groups across five countries to gather nuanced insights into media consumption habits and perceptions of credibility among different age groups. Researchers analyze how individuals from various age cohorts engage with and evaluate information from political media sources. By focusing on qualitative methods, the study aims to capture rich, contextual data that illuminates the factors influencing media trust and consumption preferences across generational divides.
+
+**Findings:** <br />
+- Older age cohorts tend to rely more on traditional media sources such as newspapers and broadcast news, valuing their perceived credibility and established reputation.
+- Younger age groups exhibit greater diversity in their media consumption, incorporating online platforms and social media alongside traditional sources.
+- Trust in information sources varies significantly across age groups, with younger individuals often skeptical of traditional media's objectivity and older individuals expressing concerns about the reliability of online content.
+- Perceptions of credibility are shaped by factors such as familiarity, transparency, and perceived bias, influencing how different generations assess the trustworthiness of media outlets.
+- The study underscores the importance of understanding generational differences in media consumption and trust perceptions to effectively address challenges related to misinformation and media literacy in diverse age demographics.
+
 
 
