@@ -6,5 +6,5 @@ Working with ThreatPie, we will analyze web browsing data, find patterns leading
 - Gabe Rice C'25
 - Nicole Nguyen C'26
 - Mohamed Salem C'26
-- Jaweria Jaleel C'27
+- Jawaria Jaleel C'27
 - Perla Guzman C'27
