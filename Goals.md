@@ -1,8 +1,5 @@
 **Goals**
 
-PATHS to disinformation
-Client: Dr. Ana S. Cardenal
-
 Bare Minimum Goals:
 Make sure the audience can understand the study in a straightforward way and can keep up with the scope and details of our research as we share more.
 Merge clean YouGov and ForthRight Data.
