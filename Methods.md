@@ -1,0 +1,2 @@
+(tentative) 
+We intend to use a linear regression model to quantify the relationship between political affiliation bias and the consumption of disinformation. Linear regression will be chosen for its simplicity and interpretability, allowing us to understand the direct impact of political affiliation on disinformation consumption. The model controlled for the time spent online and the diversity of sites visited, providing insights into how political affiliation influences disinformation consumption.
