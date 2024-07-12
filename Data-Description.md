@@ -7,19 +7,20 @@ Our data comes from YouGov and Forthright. We have three months' worth of global
 **Know what's in the data?**
 The data includes three months' worth of web tracking information, with the following details:
 
-| Name In Data | Meaning | | Notes | 
-|:------------ |:--------------:||--------------:|
-| Case/Personal ID [case_id / person_id]      | Unique identifiers for individuals.         | | The YouGov dataset has person_id while the Forthright data set has case_id |
-| Start/End Time on Site [start_time & end_time]       | Duration of site visits.        | | The YouGov dataset only has start_time  |
-| Site Duration [site_duration]     | How much time the person spent on the site in seconds.         | | The forthright dataset has another duration column in milliseconds |
-| Domain [domain] | Name of the website without the HTML ending, I.E., Google         | | This is essentially the property name |
-| Extension [extension]       | Name of the website with the HTML ending I.E., Gooogle.com        | | |
-| URL | The full HTML site information         | | |
-| Iso code [Iso2]      | Country code in these datasets is both US         | | This column exists because the Yougov dataset had more then just the US however, in this project, we are only focused on the US |
-| Refrence Media [ref_media]    | Form of advertising or referral media that directed users to the site.         |
-| Other [other]        | An extension of the ref_media column that serves as a secondary descriptor showing whether the site is classified as social media.        | | |
-| Political Ideology [q12_ideology / Q13 ]         | A persons political ideology from the survey         | | This is on a scale from 1-10. 1 being very left-leaning and 10 being very right leaning, 5 being neural|
-| Political Slant [slant] | | A classification of a persons political slant | | 1-4 = left, 5 = neutral, 6-10 = Right |
+| Name In Data                         | Meaning                                                                                       | Notes                                                                                                           |
+|:-------------------------------------|:----------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------|
+| Case/Personal ID [case_id / person_id] | Unique identifiers for individuals.                                                           | The YouGov dataset has person_id while the Forthright dataset has case_id                                      |
+| Start/End Time on Site [start_time / end_time] | Duration of site visits.                                                                     | The YouGov dataset only has start_time                                                                        |
+| Site Duration [site_duration]        | How much time the person spent on the site in seconds.                                        | The Forthright dataset has another duration column in milliseconds                                            |
+| Domain [domain]                      | Name of the website without the HTML ending, i.e., Google                                     | This is essentially the property name                                                                         |
+| Extension [extension]                | Name of the website with the HTML ending, i.e., Google.com                                    |                                                                                                                |
+| URL                                  | The full HTML site information                                                                |                                                                                                                |
+| Iso code [Iso2]                      | Country code in these datasets is both US                                                     | This column exists because the YouGov dataset had more than just the US; however, in this project, we are only focused on the US |
+| Reference Media [ref_media]          | Form of advertising or referral media that directed users to the site.                        |                                                                                                                |
+| Other [other]                        | An extension of the ref_media column that serves as a secondary descriptor showing whether the site is classified as social media. |                                                                                                                |
+| Political Ideology [q12_ideology / Q13] | A person's political ideology from the survey                                                | This is on a scale from 1-10. 1 being very left-leaning, 10 being very right-leaning, and 5 being neutral      |
+| Political Slant [slant]              | A classification of a person's political slant                                                | 1-4 = left, 5 = neutral, 6-10 = right                                                                          |
+
 
 
 - **Provided Category**: Type of source, mostly news.
