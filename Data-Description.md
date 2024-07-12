@@ -5,8 +5,15 @@
 Our data comes from YouGov and Forthright. We have three months' worth of global web browsing information provided by these organizations. Our contractor, Dr. Cardenal, has asked us to limit our scope to the USA to determine what leads people to untrustworthy sources of information.
 
 **Know what's in the data?**
-
 The data includes three months' worth of web tracking information, with the following details:
+
+| Left Aligned | Center Aligned |
+|:------------ |--------------:|
+| Case/Personal ID        | Unique identifiers for individuals.         |
+| Row 2        | Data 3         | 
+| Row 3        | Data 5         |
+
+
 - **Case/Personal ID**: Unique identifiers for individuals.
 - **Region**: Geographical location of users.
 - **Start/End Time on Site**: Duration of site visits.
