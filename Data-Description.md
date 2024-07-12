@@ -4,7 +4,7 @@
 
 Our data comes from YouGov and Forthright. We have three months' worth of global web browsing information provided by these organizations. Our contractor, Dr. Cardenal, has asked us to limit our scope to the USA to determine what leads people to untrustworthy sources of information.
 
-**Know what's in the data?**
+**What's in the data?**
 The data includes three months' worth of web tracking information, with the following details:
 
 | Name In Data                         | Meaning                                                                                       | Notes                                                                                                           |
