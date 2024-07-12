@@ -42,29 +42,8 @@ This data is crucial for understanding how people end up on untrustworthy websit
    - **Duration:** Length of time spent on specific websites or pages.
 
 
-**What is the unit of observation in each dataset?**
+**Order Of Operations**
 
-The unit of observation is each person identified by a Case ID.
-
-**What in this dataset is important to your project?**
-
-**YouGov:**
-- **App Usage**: Person_id, device, app_name, app_category, start_time, page_duration, and iso2.
-- **Sites**: Value (site name), type (categorizing the site into different genres such as media, referrals, social media, etc.), and iso (country).
-- **Surveys**: caseid, gender, start/end time, person id, age.
-- **Webtracking**: Person_id, device, domain, subdomain, start_time, page_duration, and iso2. Important for identifying sites people landed on and how long they spent on them.
-
-**Forthright:**
-- **Webtracking**: session_id, visit_id, device_id, device, member_id, site_id & site_name, domain, property_id, property_name, property_visit_id, url, provided_category, start_time_local & start_time_utc, end_time_local & end_time_utc, duration_ms & duration_seconds, type (website or app), ref_media, other (social media).
-
-**Predetermined News Visits:**
-- **Site_name**: The URL of the site.
-- **Domain**: Provider of the website (e.g., nytimes, ted, foxnews).
-- **Property_name**: Name (e.g., BBC, New York Times, Fox News).
-- **Provided_category**: Category of the site (all entries labeled as news).
-- **Ref_media**: Labeled as media, referrals, or N/A.
-- **Other**: Subcategories (e.g., Twitter's provided category is news, but its other section is labeled as social media).
-- **Type**: App or website.
 
 **Screener Data:**
 For both the YouGov and Forthright datasets, a survey containing personal information for each individual ID was provided. We used this information to merge it with the respective datasets, allowing us to organize and extract specific details such as age group, gender, political affiliation, education level, annual household income, and race.
