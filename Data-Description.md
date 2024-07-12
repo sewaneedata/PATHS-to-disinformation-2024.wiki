@@ -7,20 +7,21 @@ Our data comes from YouGov and Forthright. We have three months' worth of global
 **Know what's in the data?**
 The data includes three months' worth of web tracking information, with the following details:
 
-| Left Aligned | Center Aligned |
-|:------------ |--------------:|
-| Case/Personal ID        | Unique identifiers for individuals.         |
-| Row 2        | Data 3         | 
-| Row 3        | Data 5         |
+| Name In Data | Meaning | | Notes | 
+|:------------ |:--------------:||--------------:|
+| Case/Personal ID [case_id / person_id]      | Unique identifiers for individuals.         | | The YouGov dataset has person_id while the Forthright data set has case_id |
+| Start/End Time on Site [start_time & end_time]       | Duration of site visits.        | | The YouGov dataset only has start_time  |
+| Site Duration [site_duration]     | How much time the person spent on the site in seconds.         | | The forthright dataset has another duration column in milliseconds |
+| Domain [domain] | Name of the website without the HTML ending, I.E., Google         | | This is essentially the property name |
+| Extension [extension]       | Name of the website with the HTML ending I.E., Gooogle.com        | | |
+| URL | The full HTML site information         | | |
+| Iso code [Iso2]      | Country code in these datasets is both US         | | This column exists because the Yougov dataset had more then just the US however, in this project, we are only focused on the US |
+| Refrence Media [ref_media]    | Form of advertising or referral media that directed users to the site.         |
+| Other [other]        | An extension of the ref_media column that serves as a secondary descriptor showing whether the site is classified as social media.        | | |
+| Political Ideology [q12_ideology / Q13 ]         | A persons political ideology from the survey         | | This is on a scale from 1-10. 1 being very left-leaning and 10 being very right leaning, 5 being neural|
+| Political Slant [slant] | | A classification of a persons political slant | | 1-4 = left, 5 = neutral, 6-10 = Right |
 
 
-- **Case/Personal ID**: Unique identifiers for individuals.
-- **Region**: Geographical location of users.
-- **Start/End Time on Site**: Duration of site visits.
-- **Site Names**: Names of websites visited.
-- **Age/Gender**: Demographic information of users.
-- **Domain**: Company name associated with the site (e.g., NBC.com -> domain name: NBC).
-- **Property Names**: Umbrella terms referring to the site.
 - **Provided Category**: Type of source, mostly news.
 - **Ref Media**: Form of advertising or referral media that directed users to the site.
 
