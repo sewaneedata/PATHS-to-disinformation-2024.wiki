@@ -22,21 +22,29 @@ The data includes three months' worth of web tracking information, with the foll
 | Political Slant [slant]              | A classification of a person's political slant                                                | 1-4 = left, 5 = neutral, 6-10 = right                                                                          |
 
 
-
-- **Provided Category**: Type of source, mostly news.
-- **Ref Media**: Form of advertising or referral media that directed users to the site.
-
 **Why is this data important to us and our project?**
 
 This data is crucial for understanding how people end up on untrustworthy websites. It allows us to examine the search engines used, the subsequent clicks, the time spent on these sites, and whether the sites are considered reliable or not. Additionally, we can analyze users' political views and their potential influence on the type of media consumed. This analysis is essential to identifying patterns and factors that lead to the consumption of false information.
 
 **What kind of data is it?**
 
-The dataset includes numerical data, strings, numbers, and dates.
+1. **Numerical Data:**
+   - **Counts and Frequencies:** Number of visits to specific websites, clicks, shares, etc.
+   - **Engagement Metrics:** Time spent on a page, interaction rates.
+   - **Demographics:** Age, income levels, etc., if available.
+
+2. **Strings:**
+   - **Text Data:** URLs, website names, article titles, and content snippets.
+   - **Categories:** Labels for types of media (reliable, unreliable, partisan, etc.), user identifiers, ideological labels.
+
+3. **Dates:**
+   - **Timestamp Data:** Date and time of website visits, interactions, and data collection points.
+   - **Duration:** Length of time spent on specific websites or pages.
+
 
 **What is the unit of observation in each dataset?**
 
-The unit of observation is each person, identified by a Case ID.
+The unit of observation is each person identified by a Case ID.
 
 **What in this dataset is important to your project?**
 
@@ -57,6 +65,9 @@ The unit of observation is each person, identified by a Case ID.
 - **Ref_media**: Labeled as media, referrals, or N/A.
 - **Other**: Subcategories (e.g., Twitter's provided category is news, but its other section is labeled as social media).
 - **Type**: App or website.
+
+**Screener Data:**
+For both the YouGov and Forthright datasets, a survey containing personal information for each individual ID was provided. We used this information to merge it with the respective datasets, allowing us to organize and extract specific details such as age group, gender, political affiliation, education level, annual household income, and race.
 
 
 
